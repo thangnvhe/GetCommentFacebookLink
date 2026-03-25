@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Comment Scanner",
+  "version": "1.0",
+  "description": "Tool tự động cuộn và lấy link comment từ Activity Log",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage" 
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Mở Scanner"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
